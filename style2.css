@@ -1,0 +1,76 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bitcount+Ink:wght@100..900&family=Boldonse&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    background-image:linear-gradient(to right, 	#999999, #777777, #555555);
+    font-family:'Courier New', Courier, monospace;
+    color:white;
+    text-shadow:2px 2px 9px black;
+}
+h1, p{
+    animation-name:text;
+}
+h1{
+    animation-timing-function:ease-in-out;
+    animation-duration:3s;
+}
+p{
+    animation-timing-function:ease-in-out;
+    animation-duration:3s;
+}
+@keyframes text{
+    from{
+        opacity:0%;
+    }
+    to{
+        opacity:100%;
+    }
+}
+#son{
+    border-radius:12px;
+    background-color:white;
+    border:2px solid black;
+    padding:2px;
+    box-shadow:2px 2px 5px black;
+}
+#small-container{
+    width:400px;
+    color:black;
+    background-image:linear-gradient(to bottom, gray, white);
+    border:2px solid white;
+    padding:5px;
+    border-radius:12px;
+}
+#messages{
+    background-color:#777777;
+    border:2px solid white;
+    border-radius:9px;
+    animation-name:down;
+    animation-timing-function: ease-in-out;
+    animation-duration:3s;
+    color:black;
+}
+@keyframes down{
+    from{
+        margin-top:45px;
+    }
+    to{
+        margin-top:0px;
+    }
+}
+#fader{
+    animation-name:dropDown;
+    border-radius:9px;
+    box-shadow:2px 2px 5px black;
+    animation-timing-function: ease-in-out;
+    animation-duration:3s;
+}
+@keyframes dropDown{
+    from{
+        margin-top:0px;
+        opacity:0%;
+    }
+    to{
+        margin-top:15px;
+        opacity:100%;
+    }
+}

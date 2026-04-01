@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bitcount+Ink:wght@100..900&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    background-color:black;
+    color:white;
+    font-family:"Bitcount Ink";
+}
+button{
+    background-color:white;
+    box-shadow:2px 2px 4px white;
+    box-shadow:-2px -2px 4px red;
+    color:black;
+    border-top:2px solid black;
+    font-size:18px;
+    font-family:"Archivo Black";
+    border-radius:9px;
+}
+button:hover{
+    background-color:black;
+    color:red;
+}
